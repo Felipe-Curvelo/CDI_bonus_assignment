@@ -7,6 +7,8 @@ This project implements a data product to calculate the daily CDI (Certificado d
 The core logic for these operations is implemented within the `cdi_interest_calculator.py` script.
 
 
+For the local entry point, see [cdi_interest_calculator.py](cdi_interest_calculator.py). The setup below explains how to configure the two expected CSV inputs, `data/Transactions.csv` and `data/CDIRates.csv`, and run the Spark job.
+
 ## 2. How to Run the Service
 
 ### 2.1. Dependencies
